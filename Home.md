@@ -22,29 +22,6 @@ Les membres constituant l'équipe de développement sont :
 
 ## Structure et architecture
 
-### Structure des dossiers :
-
-ChemicalSimilarityViewer<br>
-├── backend<br>
-│   ├── app.py<br>
-│   ├── _databaseUser (optional)_<br>
-│   │   └── init_dbU.py<br>
-│   │   └── shemaU.sql<br>
-│   │   └── databaseU.db<br>
-│   ├── _databaseMolecules (optional)_<br>
-│   │   └── init_dbMol.py<br>
-│   │   └── shemaMol.sql<br>
-│   │   └── databaseMol.db<br>
-│   ├── tools<br>
-│   │   └── parseur.py<br>
-│   │   └── algo.py<br>
-│   │   └── graphBuilder.py<br>
-├── frontend<br>
-│   ├── templates<br>
-│   │   └── index.html<br>
-│   ├── App.css<br>
-│   ├── App.js<br>
-└── README.md<br>
-
-### Schéma UML
-![Schéma UML](https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/UML.PNG)
+Schéma UML            |  Diagramme de séquence | Architecture Dossiers
+:-------------------------:|:-------------------------:|:-------------------------:
+<img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/UML.PNG" alt="Schéma UML" width="500"/> |  <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/DiagrammeSequence.PNG" alt="Diagramme de séquence" width="500"/> | <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/StructureDossiers.png" alt="DArchitecture Dossiers" width="500"/>
