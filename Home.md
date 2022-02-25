@@ -11,3 +11,29 @@ Ce projet, qui vise à développer un service permettant de comparer la similitu
 
 Les membres constituant l'équipe de développement sont :  
 - Noé Bernigaud et Antoine Venturelli, tout deux étudiants en Master 1 Informatique à Nice et ayant pour encadrant Fabrice Camilleri, Datascientist chez Bayer.
+
+### Structure et Architecture
+
+#Structure des dossiers:
+
+ChemicalSimilarityViewer
+├── backend
+│   ├── app.py
+│   ├── _databaseUser (optional)_
+│   │   └── init_dbU.py
+│   │   └── shemaU.sql
+│   │   └── databaseU.db
+│   ├── _databaseMolecules (optional)_
+│   │   └── init_dbMol.py
+│   │   └── shemaMol.sql
+│   │   └── databaseMol.db
+│   ├── tools
+│   │   └── parseur.py
+│   │   └── algo.py
+│   │   └── graphBuilder.py
+├── frontend
+│   ├── templates
+│   │   └── index.html
+│   ├── App.css
+│   ├── App.js
+└── README.md
