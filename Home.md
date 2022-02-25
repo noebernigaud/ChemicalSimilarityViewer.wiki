@@ -12,9 +12,9 @@ Ce projet, qui vise à développer un service permettant de comparer la similitu
 Les membres constituant l'équipe de développement sont :  
 - Noé Bernigaud et Antoine Venturelli, tout deux étudiants en Master 1 Informatique à Nice et ayant pour encadrant Fabrice Camilleri, Datascientist chez Bayer.
 
-### Structure et Architecture
+# Structure et Architecture
 
-#Structure des dossiers:
+### Structure des dossiers:
 
 ChemicalSimilarityViewer<br>
 ├── backend<br>
