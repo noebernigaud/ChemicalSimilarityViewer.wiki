@@ -16,24 +16,24 @@ Les membres constituant l'équipe de développement sont :
 
 #Structure des dossiers:
 
-ChemicalSimilarityViewer
-├── backend
-│   ├── app.py
-│   ├── _databaseUser (optional)_
-│   │   └── init_dbU.py
-│   │   └── shemaU.sql
-│   │   └── databaseU.db
-│   ├── _databaseMolecules (optional)_
-│   │   └── init_dbMol.py
-│   │   └── shemaMol.sql
-│   │   └── databaseMol.db
-│   ├── tools
-│   │   └── parseur.py
-│   │   └── algo.py
-│   │   └── graphBuilder.py
-├── frontend
-│   ├── templates
-│   │   └── index.html
-│   ├── App.css
-│   ├── App.js
-└── README.md
+ChemicalSimilarityViewer<br>
+├── backend<br>
+│   ├── app.py<br>
+│   ├── _databaseUser (optional)_<br>
+│   │   └── init_dbU.py<br>
+│   │   └── shemaU.sql<br>
+│   │   └── databaseU.db<br>
+│   ├── _databaseMolecules (optional)_<br>
+│   │   └── init_dbMol.py<br>
+│   │   └── shemaMol.sql<br>
+│   │   └── databaseMol.db<br>
+│   ├── tools<br>
+│   │   └── parseur.py<br>
+│   │   └── algo.py<br>
+│   │   └── graphBuilder.py<br>
+├── frontend<br>
+│   ├── templates<br>
+│   │   └── index.html<br>
+│   ├── App.css<br>
+│   ├── App.js<br>
+└── README.md<br>
