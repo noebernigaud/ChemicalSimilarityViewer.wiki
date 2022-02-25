@@ -9,20 +9,20 @@ Ce projet, qui vise à développer un service permettant de comparer la similitu
 * 2- [Environnement technique](https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/wiki/#environnement-technique)
 * 3- [Structure et architecture](https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/wiki/#structure-et-architecture)
 
-### Présentation des membres
+## Présentation des membres
 
 Les membres constituant l'équipe de développement sont :  
 - Noé Bernigaud et Antoine Venturelli, tout deux étudiants en Master 1 Informatique à Nice et ayant pour encadrant Fabrice Camilleri, Datascientist chez Bayer.
 
 
-### Environnement technique
+## Environnement technique
 - Outils de programmation : Python (version 3.10), Flask, JavaScript (React)
 - Environement de développement : Visual Studio Code
 - Gestionnaire de versions : Github
 
-### Structure et architecture
+## Structure et architecture
 
-#### Structure des dossiers :
+### Structure des dossiers :
 
 ChemicalSimilarityViewer<br>
 ├── backend<br>
@@ -45,3 +45,6 @@ ChemicalSimilarityViewer<br>
 │   ├── App.css<br>
 │   ├── App.js<br>
 └── README.md<br>
+
+### Schéma UML
+![Schéma UML](https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/UML.PNG)
