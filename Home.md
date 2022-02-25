@@ -24,4 +24,4 @@ Les membres constituant l'équipe de développement sont :
 
 Schéma UML            |  Diagramme de séquence | Architecture Dossiers
 :-------------------------:|:-------------------------:|:-------------------------:
-<img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/UML.PNG" alt="Schéma UML" width="500"/> |  <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/DiagrammeSequence.PNG" alt="Diagramme de séquence" width="500"/> | <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/StructureDossiers.png" alt="DArchitecture Dossiers" width="500"/>
+<img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/UML.PNG" alt="Schéma UML" width="500"/> |  <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/DiagrammeSequence.PNG" alt="Diagramme de séquence" width="500"/> | <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/StructureDossiers.png" alt="Architecture Dossiers" width="500"/>
