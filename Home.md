@@ -37,3 +37,5 @@ Dans le cadre de notre projet, chaque sprint a une durée d'une semaine. A chaqu
 * Daily scrum : impossible à faire avec uniquement un meeting par semaine. Sert à échanger ce que l'on a fait dans la journée, et discuter des tâches difficiles.
 <br>
 <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/scrum.jpg" alt="Architecture Dossiers" width="500"/>
+
+## Versions du projet 
