@@ -29,6 +29,21 @@ Schéma UML            |  Diagramme de séquence | Architecture Dossiers
 ## Organisation du projet
 
 Pour l'organisation du projet, nous avons décidé de nous rapprocher au plus possible du modèle "Scrum". Ce choix d'organisation nous permet de respecter la méthode agile et ainsi de s'adapter aux besoin évoluant du "product owner", ici l'encadrant. De plus, cette méthode est moderne et très utilisée en entreprise.
+```mermaid
+flowchart LR
+subgraph Automaton
+direction LR
+0((q1)) -->| 0 | 1((q0))
+0((q1)) -->| 1 | 0((q1))
+1((q0)) -->| 0,1 | 0((q1))
+subgraph InitialStates
+1
+end
+end
+click 0 undefinedCallback "0";
+click 1 undefinedCallback "1";
+```
+
 
 Dans le cadre de notre projet, chaque sprint a une durée d'une semaine. A chaque meeting avec l'encadrant sont effectué les différentes composantes de la méthode Scrum :
 * Sprint review : présentation de ce qui a été développé pendant le sprint en cours.
@@ -38,4 +53,4 @@ Dans le cadre de notre projet, chaque sprint a une durée d'une semaine. A chaqu
 <br>
 <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/scrum.jpg" alt="Architecture Dossiers" width="500"/>
 
-## Versions du projet 
+## Versions du projet
