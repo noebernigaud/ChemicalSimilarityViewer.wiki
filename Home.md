@@ -39,3 +39,7 @@ Dans le cadre de notre projet, chaque sprint a une durée d'une semaine. A chaqu
 <img src="https://github.com/FabriceCamilleri/ChemicalSimilarityViewer/blob/main/Images/scrum.jpg" alt="Architecture Dossiers" width="500"/>
 
 ## Versions du projet
+
+choix techno:
+-flask: simple pour le backend, s'associe bien avec l'aglorithme déjà ecrit en python, bien documenté, gratuit, populaire
+-reactjs: pas besoin de reload la page, permet interaction facile avc flask, l'encandrant voulait des choses interactives, bien documenté, gratuit, populaire
